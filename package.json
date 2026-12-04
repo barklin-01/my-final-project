@@ -1,0 +1,25 @@
+{
+  "name": "my-final-project",
+  "version": "1.0.0",
+  "description": "It´s a web page of the online store",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build --emptyOutDir"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barklin-01/my-final-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/barklin-01/my-final-project/issues"
+  },
+  "homepage": "https://github.com/barklin-01/my-final-project#readme",
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}
