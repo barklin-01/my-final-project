@@ -36,14 +36,64 @@
         <span id="name-page"> Online Store | Barkline</span>
         <nav class="links">
             <ul>
-                <li><a href="siteplan.html">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="store.html">Store</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="contact-us.html">Contact Us</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
+        <div class="hero">
+            <section>
+                <picture>
+                    <source srcset="images/header1.webp" media="(max-width: 600px)" type="image/webp">
+                    <source srcset="images/header3.webp" media="(max-width: 1200px)" type="image/webp">
+                    <source srcset="images/header2.webp" type="image/webp">
+                    <img src="images/header3.webp" alt="Fondo de pantalla de la pagina" loading="lazy">
+                </picture>
+                <div class="hero-text">
+                    <h1 class="title-1">BARKLINE</h1>
+                    <P class="sub1">CULTURE AND TRADITION</P>
+                </div>
+        
+            </section>
+            <section class="about">
+                <h2 class="t2">We create your Kichwa Legacy</h2>
+                <p class="pt">Unique designs, elegant colors, one-of-a-kind styles just for you</p>
+                <a class="aboutbutton" href="store.html">Discover us!</a>
+            </section>
+        </div>
+        <h2 class="page1">Home</h2>
+        <div class="contenedor1">
+            <section class="suscribete">
+                <h2 class="t2">Subscribe to our page</h2>
+                <p class="pt">Receive exclusive offers, news and new products in your email or cellphone number.</p>
+                <form class="formulario" method="get" action="thankyou.html">
+                    <input type="hidden" name="formType" value="subscribe">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" name="firstName" id="firstName" required>
+        
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email">
+        
+                    <label for="number">Phone Number</label>
+                    <input type="tel" id="number" name="number" pattern="[0-9+\-\s]{7,20}">
+        
+                    <button type="submit" class="button">Subscribe</button>
+                </form>
+            </section>
+            <section class="events"></section>
+        </div>
+        <h2 class="page1">Products</h2>
+        <section class="random-product"></section>
+        <!-- MODAL -->
+        <div id="eventmodal" class="modal hidden">
+            <div class="modal-content">
+                <div id="modalbody"></div>
+                <button id="closemodal" class="close-btn">Close</button>
+            </div>
+        </div>
     </main>
 
     <footer>
