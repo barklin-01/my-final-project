@@ -310,145 +310,16 @@ footer .redes img:hover {
 
 /*Cards*/
 
-.store {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 15px;
-    padding: 15px;
-}
 
-.store img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    display: block;
-    margin: 0 auto;
-    padding: 10px;
-}
-
-.card {
-    background-color: rgb(255, 248, 239);
-    border-radius: 12px;
-    overflow: hidden;
-    border: 2px solid var(--color2);
-}
-
-.card h2 {
-    display: block;
-    background-color: var(--color2);
-    color: var(--color3);
-    width: 100%;
-    margin: 0;
-    padding: 10px;
-    font-size: 1.1rem;
-    border-top-left-radius: 8px;
-    border-top-right-radius: 8px;
-}
-
-.price,
-.description {
-    text-align: center;
-    margin-bottom: 10px;
-}
 
 /*Eventoooos*/
-.events {
-    display: grid;
-    grid-template-columns: 1fr;
-    position: static;
-    max-width: 95%;
-    height: auto;
-    margin: 20px auto;
-    border: 3px solid var(--color2);
-}
 
-.event-card {
-    display: flex;
-    flex-direction: column;
-}
-
-.event-card .info-btn {
-    width: 100%;
-    margin: 0;
-    border-radius: 0;
-}
-
-/* Modal */
-/* ===== MODAL BACKGROUND ===== */
-.modal {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.6);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 9999;
-}
 
 /* clase para ocultar */
 .hidden {
     display: none;
 }
 
-/* ===== MODAL BOX ===== */
-.modal-content {
-    background: #fff;
-    width: 85%;
-    height: auto;
-    border-radius: 12px;
-    padding: 10px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-    animation: fadeIn 0.3s ease-in-out;
-    display: flex;
-    flex-direction: column;
-    border: 2px solid var(--color2);
-}
-
-.close-btn {
-    margin-top: 15px;
-    align-self: center;
-    background: #fa3434;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-.close-btn:hover {
-    background: #c62828;
-}
-
-/* contenido del modal */
-#modalbody h2 {
-    margin-top: 0;
-    color: #fa3434;
-    text-align: center;
-}
-
-#modalbody p {
-    margin: 8px 0;
-    line-height: 1.5;
-    text-align: center;
-}
-
-/*Card de productos random*/
-.random-product {
-    display: grid;
-    grid-template-columns: 1fr;
-    max-width: 100%;
-    margin: 10px 0;
-}
-
-.random-product img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    padding: 10px;
-}
 
 /*h2 title from siteplan*/
 .page1 {

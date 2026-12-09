@@ -17,9 +17,8 @@
     <link rel="stylesheet" href="style/normal.css">
     <link rel="stylesheet" href="style/small.css">
     <link rel="stylesheet" href="style/large.css">
-    <script src="scripts/scripts.js" type="module"></script>
+    <script type="module" src="scripts/scripts.js"></script>
     <script type="module" src="scripts/event.js"></script>
-    <script type="module" src="scripts/product.js"></script>
     <script type="module" src="scripts/aleatoryproduct.js"></script>
 
     <link rel="icon" href="images/logo.webp" type="image/x-icon">
@@ -35,6 +34,7 @@
     <header>
         <img src="images/logo1.webp" alt="logo of the store">
         <span id="name-page"> Online Store | Barkline</span>
+        <button id="menu-button" aria-label="Menu">&#9776;</button>
         <nav class="links">
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -57,7 +57,7 @@
                     <h1 class="title-1">BARKLINE</h1>
                     <P class="sub1">CULTURE AND TRADITION</P>
                 </div>
-        
+
             </section>
             <section class="about">
                 <h2 class="t2">We create your Kichwa Legacy</h2>
@@ -74,18 +74,18 @@
                     <input type="hidden" name="formType" value="subscribe">
                     <label for="firstName">First Name:</label>
                     <input type="text" name="firstName" id="firstName" required>
-        
+
                     <label for="email">Email Address:</label>
                     <input type="email" id="email" name="email">
-        
+
                     <label for="number">Phone Number</label>
                     <input type="tel" id="number" name="number" pattern="[0-9+\-\s]{7,20}">
-        
+
                     <button type="submit" class="button">Subscribe</button>
                 </form>
             </section>
         </div>
-        <h2 class="page1">Products</h2>
+
     </main>
 
     <footer>
