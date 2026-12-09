@@ -308,12 +308,6 @@ footer .redes img:hover {
     background: #c62828;
 }
 
-/*Cards*/
-
-
-
-/*Eventoooos*/
-
 
 /* clase para ocultar */
 .hidden {
@@ -343,15 +337,6 @@ footer .redes img:hover {
 }
 
 /*Information*/
-.information {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    font-size: 15px;
-    flex-wrap: wrap;
-    margin: 10px 0 10px 0;
-}
 
 form {
     background: rgb(249, 230, 230);
@@ -378,7 +363,7 @@ form textarea {
     width: 100%;
     padding: 8px 12px;
     margin-top: 5px;
-    border: 1px solid #ccc;
+    border: 1px solid #7a0d0d;
     border-radius: 4px;
     font-size: 1rem;
 }
@@ -391,7 +376,7 @@ form textarea {
 form input[type="submit"] {
     display: block;
     background-color: var(--color2);
-    color: white;
+    color: var(--color3);
     padding: 12px 20px;
     border: none;
     border-radius: 6px;
@@ -403,4 +388,38 @@ form input[type="submit"] {
 
 form input[type="submit"]:hover {
     background-color: #c62828;
+}
+/*Map*/
+.map-section {
+    max-width: 100%;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+#map {
+    height: 500px;
+    width: 800px;
+    max-width: 100%;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 10px auto;
+    border: 2px solid var(--color2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.leaflet-container .directions-btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background-color: #ff8383;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    margin: center
+
+}
+
+.leaflet-container .directions-btn:hover {
+    background-color: #ff6060;
+    color: white;
 }
