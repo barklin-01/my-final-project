@@ -50,60 +50,62 @@
             <h1 class="title-1">Barkline</h1>
             <p>CULTURE AND TRADITION</p>
         </div>
-        <div class="contenedorform">
-            <h1>Contact Us</h1>
-
-            <form method="get" action="thankyou.html">
-                <input type="hidden" name="formType" value="contact">
-                <label>
-                    First Name:
-                    <input type="text" name="firstName" required title="Enter your first name"
-                        autocomplete="given-name">
-                </label>
-
-                <label>
-                    Last Name:
-                    <input type="text" name="lastName" required title="Enter your last name" autocomplete="family-name">
-                </label>
-
-                <label>
-                    Email:
-                    <input type="email" name="email" required title="Enter a valid email" autocomplete="email"
-                        placeholder="example@mail.com">
-                </label>
-
-                <label>
-                    Mobile Phone:
-                    <input type="tel" name="phone" required title="Enter your mobile phone number" autocomplete="tel">
-                </label>
-
-                <label>
-                    How can we help you?
-                    <select name="purpose" required title="Select an option">
-                        <option value="">-- Select one option --</option>
-                        <option value="purchasing_assistant">Purchasing assistant</option>
-                        <option value="special_shipments">Special shipments</option>
-                        <option value="custom_clothing">Ropa personalizada</option>
-                        <option value="returns_claims">Returns or claims</option>
-                        <option value="other">Other</option>
-                    </select>
-                </label>
-
-                <label>
-                    Business Description:
-                    <textarea name="description" title="Describe your business"></textarea>
-                </label>
-
-                <input type="hidden" name="timestamp" id="timestamp">
-
-                <input type="submit" value="Submit Application">
-
-            </form>
+        <div class="contact-find">
+            <div class="contenedorform">
+                <h1>Contact Us</h1>
+            
+                <form method="get" action="thankyou.html">
+                    <input type="hidden" name="formType" value="contact">
+                    <label>
+                        First Name:
+                        <input type="text" name="firstName" required title="Enter your first name" autocomplete="given-name">
+                    </label>
+            
+                    <label>
+                        Last Name:
+                        <input type="text" name="lastName" required title="Enter your last name" autocomplete="family-name">
+                    </label>
+            
+                    <label>
+                        Email:
+                        <input type="email" name="email" required title="Enter a valid email" autocomplete="email"
+                            placeholder="example@mail.com">
+                    </label>
+            
+                    <label>
+                        Mobile Phone:
+                        <input type="tel" name="phone" required title="Enter your mobile phone number" autocomplete="tel">
+                    </label>
+            
+                    <label>
+                        How can we help you?
+                        <select name="purpose" required title="Select an option">
+                            <option value="">-- Select one option --</option>
+                            <option value="purchasing_assistant">Purchasing assistant</option>
+                            <option value="special_shipments">Special shipments</option>
+                            <option value="custom_clothing">Ropa personalizada</option>
+                            <option value="returns_claims">Returns or claims</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </label>
+            
+                    <label>
+                        Business Description:
+                        <textarea name="description" title="Describe your business"></textarea>
+                    </label>
+            
+                    <input type="hidden" name="timestamp" id="timestamp">
+            
+                    <input type="submit" value="Submit Application">
+            
+                </form>
+            </div>
+            <section class="map-section">
+                <h1>Find Us</h1>
+                <div id="map"></div>
+            </section>
         </div>
-        <section class="map-section">
-            <h1>Find Us</h1>
-            <div id="map"></div>
-        </section>
+
     </main>
 
     <footer>
