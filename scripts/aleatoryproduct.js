@@ -2,7 +2,7 @@
 // Radon productos aleatorios
 async function loadRandomProduct() {
     try {
-        const res = await fetch('/data/products.json');
+        const res = await fetch('data/products.json');
 
         if (!res.ok) {
             throw new Error('Error loading products');
