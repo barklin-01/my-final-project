@@ -12,6 +12,7 @@
         width: auto;
         background: none;
         margin-right: 20px;
+
     }
 
     .links ul {
@@ -25,6 +26,13 @@
         text-align: center;
         border: 2px solid var(--color3);
         padding: 10px;
+        transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    }
+    .links a:hover,
+    .links a:focus-visible {
+        background-color: white;
+        color: #ff8383;
+        transform: translateY(-3px);
     }
     /*mapa - formulario*/
     .contact-find {
