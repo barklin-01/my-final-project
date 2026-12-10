@@ -558,3 +558,17 @@ form input[type="submit"]:hover {
     line-height: 1.5;
     text-align: center;
 }
+/*Card de productos random*/
+.random-product {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 100%;
+    margin: 10px 0;
+}
+
+.random-product img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    padding: 10px;
+}
