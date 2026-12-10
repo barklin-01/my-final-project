@@ -1,7 +1,53 @@
 const container = document.querySelector('.store');
 const buttons = document.querySelectorAll('.filters button');
+const currencySelect = document.getElementById('currency');
+const rateInfo = document.getElementById('rate-info');
 
 let allProducts = [];
+let currentList = [];
+let currency = 'USD';
+let rate = 1;
+
+// MONEDA (API Frankfurter)
+function formatPrice(usd) {
+    return new Intl.NumberFormat('en-US', {
+        style: 'currency',
+        currency: currency
+    }).format(usd * rate);
+}
+
+async function updateRate(newCurrency) {
+    if (newCurrency === 'USD') {
+        currency = 'USD';
+        rate = 1;
+        if (rateInfo) rateInfo.textContent = '';
+        localStorage.setItem('currency', 'USD');
+        return;
+    }
+
+    try {
+        const response = await fetch(
+            `https://api.frankfurter.dev/v1/latest?base=USD&symbols=${newCurrency}`
+        );
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+        const data = await response.json();
+        rate = data.rates[newCurrency];
+        currency = newCurrency;
+
+        if (rateInfo) {
+            rateInfo.textContent = `1 USD = ${rate} ${newCurrency} (rates of ${data.date})`;
+        }
+        localStorage.setItem('currency', newCurrency);
+
+    } catch (error) {
+        console.error('Could not load exchange rate:', error);
+        currency = 'USD';
+        rate = 1;
+        if (currencySelect) currencySelect.value = 'USD';
+        if (rateInfo) rateInfo.textContent = 'Exchange rates are not available right now. Showing prices in USD.';
+    }
+}
 
 // FETCH
 async function loadProducts() {
@@ -14,6 +60,11 @@ async function loadProducts() {
 
         const data = await response.json();
         allProducts = data;
+
+        // moneda guardada
+        const savedCurrency = localStorage.getItem('currency') || 'USD';
+        if (currencySelect) currencySelect.value = savedCurrency;
+        await updateRate(savedCurrency);
 
         // revisar si hay filtro guardado
         const savedCategory = localStorage.getItem("selectedCategory");
@@ -33,6 +84,7 @@ async function loadProducts() {
 
 // MOSTRAR PRODUCTOS
 function displayProducts(products) {
+    currentList = products;
     container.innerHTML = "";
 
     if (products.length === 0) {
@@ -47,7 +99,7 @@ function displayProducts(products) {
         card.innerHTML = `
             <h2>${product.name}</h2>
             <img src="${product.image}" alt="${product.name}" loading="lazy">
-            <p class="price"><strong>$${product.price.toFixed(2)}</strong></p>
+            <p class="price"><strong>${formatPrice(product.price)}</strong></p>
             <p class="description">${product.description}</p>
         `;
 
@@ -73,6 +125,14 @@ buttons.forEach(button => {
 
     });
 });
+
+// CAMBIO DE MONEDA
+if (currencySelect) {
+    currencySelect.addEventListener('change', async () => {
+        await updateRate(currencySelect.value);
+        displayProducts(currentList);
+    });
+}
 
 // iniciar (solo si estamos en la página de la tienda)
 if (container) {
