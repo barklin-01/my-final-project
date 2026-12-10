@@ -466,6 +466,7 @@ form input[type="submit"]:hover {
     aspect-ratio: 3 / 4;
     object-fit: cover;
     border-radius: 6px;
+    padding: 10px;
 }
 
 .card .price {
