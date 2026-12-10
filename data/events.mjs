@@ -5,7 +5,7 @@ export const events = [
         date: "14 May 2026",
         location: "Plaza Cívica, Otavalo",
         entry: "$5",
-        image: "images/evento1.webp"
+        image: "events/evento1.webp"
     },
     {
         name: "Concert Pachayaku",
@@ -13,7 +13,7 @@ export const events = [
         date: "21 February  2026",
         location: "Coliseum of Liga Cantonal, Otavalo",
         entry: "$10",
-        image: "images/evento2.webp"
+        image: "events/evento2.webp"
     },
     {
         name: "Black Friday at Barkline Store",
@@ -21,6 +21,6 @@ export const events = [
         date: "5 June 2026",
         location: "Online Store",
         entry: "Free",
-        image: "images/evento3.webp"
+        image: "events/evento3.webp"
     }
 ];
