@@ -450,10 +450,15 @@ form input[type="submit"]:hover {
 }
 
 .card h2 {
-    font-size: 0.9rem;
-    margin: 0 0 0.5rem 0;
-    background-color: #ff8383;
-    color: #fff;
+    display: block;
+    background-color: var(--color2);
+    color: var(--color3);
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+    font-size: 1.1rem;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
 }
 
 .card img {
