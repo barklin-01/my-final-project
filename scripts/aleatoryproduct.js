@@ -32,7 +32,6 @@ function displayRandomProducts(products) {
                 <div class="random-card">
                     <a href="store.html?productId=${product.id}" class="random-card-link">
                         <img src="${product.image}" alt="${product.name}" loading="lazy">
-                        <p class="random-name">${product.name}</p>
                     </a>
                 </div>
             `).join('')}
