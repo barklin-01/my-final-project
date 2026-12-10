@@ -62,8 +62,12 @@
 
     .card {
         padding: 1rem;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
-
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
     .card h2 {
         font-size: 1.1rem;
     }
